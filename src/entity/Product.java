@@ -94,7 +94,7 @@ public class Product implements IApp {
             setProductId(validateStringInput(sc, "Product ID: ", 5, 5));
             setProductName(validateStringInput(sc, "Product Name: ", 10, 100));
             setOrderPrice(validateFloatInput(sc, "Order Price: ", 0));
-            setSellPrice(validateFloatInput(sc, "Sell Price: ", orderPrice + orderPrice * INTEREST));
+            setSellPrice(validateFloatInput(sc, "Sell Price: ", (float) (orderPrice + orderPrice * INTEREST)));
             System.out.print("Title: ");
             setTitle(sc.nextLine());
             System.out.print("Description: ");
